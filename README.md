@@ -1,2 +1,2 @@
-# Some-py_practice
+# Some_py_practice
 Beginner code paractice
