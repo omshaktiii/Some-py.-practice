@@ -1,0 +1,65 @@
+
+
+print("My name is om shakti mahara")
+print("I am 18 years old")
+print("I have cocmpleted my garde 12")
+print("I am studing in Bsc cloud engineering")
+print("I have just started this course and have attened classes")
+print("So i ama begineer")
+print("I chose cloud enginerring because I interested in technology")
+print("I want build sucessful career in the it field")
+print("I know a lots of things to learn but I am hard working,motivated,and willing always learn to new thing")
+print("I enjoy working with computer and imporoving my skill everyday")
+
+
+
+
+
+name = "Om"
+age = 18
+college = "LBEF"
+food = "Prasadam"
+fav = "krishna prem"
+adresses = "Mahattori"
+color = "Black"
+bottel = "hasy"
+height = 5.6
+study = "Cloud engineering"
+laptop = "Lenovo"
+print(name)
+print(age)
+print(college)
+print(food)
+print(fav)
+print(adresses)
+print(color)
+print(bottel)
+print(height)
+print(study)
+print(laptop)
+
+
+
+
+
+
+name = "Suraj"
+age = 19
+study = "Comerce"
+student = True
+adresses = "Praul"
+doctor = False
+fav = "Travelling"
+mobile = "Iphone"
+work = "shopkepper"
+gf = "Kajal singh"
+print(type(name))
+print(type(age))
+print(type(study))
+print(type(student))
+print(type(adresses))
+print(type(doctor))
+print(type(fav))
+print(type(mobile))
+print(type(work))
+print(type(gf))
